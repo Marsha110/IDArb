@@ -1,3 +1,23 @@
+# Addition configuration added by MX from TUM
+For inference use slurm at TUM:
+    1. use tmux to run this bash(optional)
+        create a new session
+        ```
+        tmux new -s idarb
+        ```
+        or
+        open idarb if the session idarb already exists:
+        ```
+        tmux a -t idarb
+        ```
+
+    2. check this file to do some change first: 
+        ```
+        sbatch 1_inference_slurm.sh
+        ```
+
+
+
 # [ICLR 2025] IDArb: Intrinsic Decomposition for Arbitrary Number of Input Views and Illuminations
 
 <div align="center">
